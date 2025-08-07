@@ -229,11 +229,11 @@
                             </MenuItem>
                         </Menu>
                         <Separator />
-                        <Menu Margin="0,1" Style="{StaticResource ToolbarMenu}">
+                        <Menu Margin="0,1" Style="{StaticResource ToolbarMenu}" Visibility="Collapsed">
                             <MenuItem
                                 Name="menuCheckUpdate"
                                 Padding="8,0"
-                                AutomationProperties.Name="{x:Static resx:ResUI.menuCheckUpdate}">
+                                AutomationProperties.Name="{x:Static resx:ResUI.menuCheckUpdate}" Visibility="Collapsed">
                                 <MenuItem.Header>
                                     <StackPanel Orientation="Horizontal">
                                         <materialDesign:PackIcon
@@ -245,12 +245,12 @@
                                 </MenuItem.Header>
                             </MenuItem>
                         </Menu>
-                        <Separator />
-                        <Menu Margin="0,1" Style="{StaticResource ToolbarMenu}">
+                        <Separator Visibility="Collapsed" />
+                        <Menu Margin="0,1" Style="{StaticResource ToolbarMenu}" Visibility="Collapsed">
                             <MenuItem
                                 x:Name="menuHelp"
                                 Padding="8,0"
-                                AutomationProperties.Name="{x:Static resx:ResUI.menuHelp}">
+                                AutomationProperties.Name="{x:Static resx:ResUI.menuHelp}" Visibility="Collapsed">
                                 <MenuItem.Header>
                                     <StackPanel Orientation="Horizontal">
                                         <materialDesign:PackIcon
@@ -262,12 +262,12 @@
                                 </MenuItem.Header>
                             </MenuItem>
                         </Menu>
-                        <Separator />
-                        <Menu Margin="0,1" Style="{StaticResource ToolbarMenu}">
+                        <Separator Visibility="Collapsed" />
+                        <Menu Margin="0,1" Style="{StaticResource ToolbarMenu}" Visibility="Collapsed">
                             <MenuItem
                                 x:Name="menuPromotion"
                                 Padding="8,0"
-                                AutomationProperties.Name="{x:Static resx:ResUI.menuPromotion}">
+                                AutomationProperties.Name="{x:Static resx:ResUI.menuPromotion}" Visibility="Collapsed">
                                 <MenuItem.Header>
                                     <StackPanel Orientation="Horizontal">
                                         <materialDesign:PackIcon
@@ -279,7 +279,7 @@
                                 </MenuItem.Header>
                             </MenuItem>
                         </Menu>
-                        <Separator />
+                        <Separator Visibility="Collapsed" />
                         <Menu Margin="0,1" Style="{StaticResource ToolbarMenu}">
                             <MenuItem
                                 x:Name="menuClose"
