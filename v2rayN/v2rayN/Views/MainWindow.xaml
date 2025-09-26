@@ -238,11 +238,11 @@
                             </MenuItem>
                         </Menu>
                         <Separator />
-                        <Menu Margin="0,1" Style="{StaticResource ToolbarMenu}">
+                        <Menu Margin="0,1" Style="{StaticResource ToolbarMenu}" Visibility="Collapsed">
                             <MenuItem
                                 Name="menuCheckUpdate"
                                 Padding="8,0"
-                                AutomationProperties.Name="{x:Static resx:ResUI.menuCheckUpdate}">
+                                AutomationProperties.Name="{x:Static resx:ResUI.menuCheckUpdate}" Visibility="Collapsed">
                                 <MenuItem.Header>
                                     <StackPanel Orientation="Horizontal">
                                         <materialDesign:PackIcon

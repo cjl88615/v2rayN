@@ -155,7 +155,7 @@ public partial class MainWindow
              .DisposeWith(disposables);
         });
 
-        this.Title = "2D";
+        this.Title = "TaliabuVPN";
 
         if (!_config.GuiItem.EnableHWA)
         {
