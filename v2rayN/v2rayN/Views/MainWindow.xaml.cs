@@ -142,7 +142,7 @@ public partial class MainWindow
              .DisposeWith(disposables);
         });
 
-        Title = $"{Utils.GetVersion()} - {(Utils.IsAdministrator() ? ResUI.RunAsAdmin : ResUI.NotRunAsAdmin)}";
+        Title = "TaliabuVPN";
         if (_config.UiItem.AutoHideStartup)
         {
             WindowState = WindowState.Minimized;
