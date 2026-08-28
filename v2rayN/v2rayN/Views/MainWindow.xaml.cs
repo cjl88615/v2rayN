@@ -142,7 +142,7 @@ public partial class MainWindow
              .DisposeWith(disposables);
         });
 
-        Title = "TaliabuVPN";
+        Title = "TaliabuVPN 20260828";
         if (_config.UiItem.AutoHideStartup)
         {
             WindowState = WindowState.Minimized;
